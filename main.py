@@ -259,6 +259,50 @@ def sources_of(docs):
     return list(dict.fromkeys(doc.metadata["source"] for doc in docs))
 
 
+# --- Mode dégradé : aucun modèle joignable (par exemple Streamlit Cloud sans clé API) -----------
+
+def provider_available():
+    """Vrai si le fournisseur choisi peut répondre : une clé pour les API, un serveur joignable pour Ollama."""
+    if PROVIDER == "openai":
+        return bool(os.getenv("OPENAI_API_KEY"))
+    if PROVIDER == "mistral":
+        return bool(os.getenv("MISTRAL_API_KEY"))
+    try:
+        return requests.get(f"{OLLAMA_URL}/api/tags", timeout=2).ok
+    except requests.RequestException:
+        return False
+
+
+def _words(text):
+    """Découpage pour BM25 : minuscules, sans accents, mots de 2 caractères ou plus."""
+    import re
+    import unicodedata
+    text = unicodedata.normalize("NFKD", text.lower()).encode("ascii", "ignore").decode()
+    return [w for w in re.findall(r"[a-z0-9]{2,}", text) if w not in _STOPWORDS]
+
+
+# Mots vides français : sans eux, « qui », « est », « les »… pèsent dans le score BM25
+_STOPWORDS = set("""au aux avec ce ces cet cette dans de des du elle en et est etait il ils la le les leur lui mais me
+meme mes moi mon ne nos notre nous on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sont sur ta
+te tes toi ton tu un une vos votre vous ete etre avoir ont fait comme plus tres aussi entre dont lors apres avant
+sans sous ainsi alors donc cela ceci celui celle ceux celles quand comment pourquoi combien""".split())
+
+
+def get_bm25_retriever(documents=None, k=TOP_K):
+    """Recherche par mots-clés (BM25), sans aucun modèle : utilisée quand aucun LLM n'est disponible.
+    Le corpus est lu dans outputs/corpus.json s'il existe (aucun appel réseau), sinon téléchargé."""
+    import json
+    from langchain_community.retrievers import BM25Retriever
+    if documents is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs", "corpus.json")
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                documents = [Document(page_content=d["page_content"], metadata=d["metadata"]) for d in json.load(f)]
+        else:
+            documents = load_documents()
+    return BM25Retriever.from_documents(split_documents(documents), preprocess_func=_words, k=k)
+
+
 # --- Bonus 32 : mémoire conversationnelle -----------------------------------------
 
 CONDENSE_PROMPT = ChatPromptTemplate.from_messages([

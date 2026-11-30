@@ -14,27 +14,40 @@ for key in ("MISTRAL_API_KEY", "OPENAI_API_KEY", "LLM_PROVIDER"):
         pass
 
 from main import (CHAT_MODEL, CITATION_PROMPT, EMBEDDING_MODEL, PROVIDER,  # noqa: E402
-                  condense_question, get_retriever, rag_answer, sources_of)
+                  condense_question, get_bm25_retriever, get_retriever, provider_available, rag_answer, sources_of)
 
 st.set_page_config(page_title="Chatbot RAG : IA générative", page_icon=":books:")
 st.title("Chatbot RAG : l'IA générative d'après Wikipedia")
-st.caption(f"Corpus : 12 pages Wikipedia en français · fournisseur : {PROVIDER} · "
-           f"chat : {CHAT_MODEL} · embeddings : {EMBEDDING_MODEL}")
+
+
+@st.cache_resource(show_spinner="Vérification du modèle de langage...")
+def llm_ready():
+    return provider_available()
 
 
 @st.cache_resource(show_spinner="Construction de l'index (une seule fois)...")
-def load_retriever():
-    """Construit (ou recharge) la base vectorielle une seule fois pour toutes les sessions."""
-    return get_retriever()
+def load_retriever(full_rag):
+    """Construit (ou recharge) l'index une seule fois pour toutes les sessions."""
+    return get_retriever() if full_rag else get_bm25_retriever()
 
 
-retriever = load_retriever()
+FULL_RAG = llm_ready()
+if FULL_RAG:
+    st.caption(f"Corpus : 12 pages Wikipedia en français · fournisseur : {PROVIDER} · "
+               f"chat : {CHAT_MODEL} · embeddings : {EMBEDDING_MODEL}")
+else:
+    st.caption("Corpus : 12 pages Wikipedia en français · mode recherche seule (BM25)")
+    st.info("**Mode démonstration : recherche seule.** Aucun modèle de langage n'est configuré sur ce serveur "
+            "(pas de clé API, pas de serveur Ollama). Le chatbot affiche les passages les plus pertinents et leurs "
+            "sources, sans rédiger de réponse. Pour la version complète, lancez l'application en local "
+            "avec Ollama ou une clé Mistral / OpenAI (voir le README).")
+retriever = load_retriever(FULL_RAG)
 
 with st.sidebar:
     st.header("Réglages")
-    use_memory = st.toggle("Mémoire de la conversation", value=True,
+    use_memory = st.toggle("Mémoire de la conversation", value=FULL_RAG, disabled=not FULL_RAG,
                            help="Reformule les questions de suivi (« Et qui l'a créé ? ») avant la recherche.")
-    use_citations = st.toggle("Citer les passages [n]", value=True)
+    use_citations = st.toggle("Citer les passages [n]", value=FULL_RAG, disabled=not FULL_RAG)
     if st.button("Nouvelle conversation"):
         st.session_state.messages = []
         st.rerun()
@@ -73,10 +86,18 @@ if question := st.chat_input("Posez une question sur l'IA générative"):
         st.markdown(question)
 
     with st.chat_message("assistant"):
-        with st.spinner("Recherche des passages et génération de la réponse..."):
-            search_query = condense_question(question, history) if use_memory else question
-            answer, docs = rag_answer(search_query, retriever, stream=False,
-                                      **({"prompt": CITATION_PROMPT} if use_citations else {}))
+        if FULL_RAG:
+            with st.spinner("Recherche des passages et génération de la réponse..."):
+                search_query = condense_question(question, history) if use_memory else question
+                answer, docs = rag_answer(search_query, retriever, stream=False,
+                                          **({"prompt": CITATION_PROMPT} if use_citations else {}))
+        else:  # mode dégradé : pas de génération, seulement la recherche
+            search_query = question
+            docs = retriever.invoke(question)
+            excerpt = lambda t: t[:350].replace("\n", " ") + ("…" if len(t) > 350 else "")
+            answer = ("*Recherche seule (BM25), sans génération : les passages les plus pertinents.*\n\n"
+                      + "\n\n".join(f"**[{i}] {d.metadata['title']}** : {excerpt(d.page_content)}"
+                                      for i, d in enumerate(docs, start=1)))
         message = {
             "role": "assistant",
             "content": answer,

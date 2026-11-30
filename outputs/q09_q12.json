@@ -1,0 +1,45 @@
+{
+ "dim": 1024,
+ "dim_minilm": 384,
+ "similarities": {
+  "bge-m3": [
+   0.386,
+   0.278
+  ],
+  "all-minilm": [
+   0.409,
+   0.343
+  ]
+ },
+ "pairs": [
+  [
+   "Qu'est-ce qu'un GAN ?",
+   "Les réseaux antagonistes génératifs opposent un générateur et un discriminateur."
+  ],
+  [
+   "Qu'est-ce qu'un GAN ?",
+   "Midjourney est une société basée à San Francisco."
+  ]
+ ],
+ "build_seconds": 8.2,
+ "reload_seconds": 0.01,
+ "n_chunks": 375,
+ "llama": [
+  {
+   "title": "LLaMA",
+   "text": "LLaMA (Large Language Model Meta AI) est une famille de grands modèles de langage développé par Meta et rendu publiquement accessible. Deux autres versions du modèle plus spécifiques, optimisées à partir de LLaMA, ont également été publiées par Meta : un agent conversationnel, appelé Llama Chat, et "
+  },
+  {
+   "title": "LLaMA",
+   "text": "LLaMA se présente comme un modèle ouvert, mais ni le code d'entrainement ni les données d'entrainement ne le sont, ce qui fait préférer le terme de « poids ouverts ». Le dépôt contient le code source d'inférence et de la documentation (guide de l'utilisateur, guide de l'utilisateur responsable et mo"
+  },
+  {
+   "title": "Intelligence artificielle générative",
+   "text": "Le 28 octobre 2024, Open source initiative propose une première version de sa définition d'IA open source, inspirée des 4 libertés de la définition du logiciel libre par la Free Software Foundation. Celle-ci impose une description complète des données d'entraînement sans pour autant imposer de mécan"
+  },
+  {
+   "title": "LLaMA",
+   "text": "=== Llama 3 ===\nLe 18 avril 2024, Meta lança Llama 3 en version 8 et 70 milliards de paramètres. Ces modèles furent pré-entraînés sur environ 15 billions de jetons de texte provenant de « sources disponibles publiquement », les modèles d'instructions étant fine-tunés sur « des ensembles de données d"
+  }
+ ]
+}

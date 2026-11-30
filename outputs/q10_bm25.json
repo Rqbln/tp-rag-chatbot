@@ -1,0 +1,242 @@
+[
+ {
+  "question": "Who came up with the idea of two neural nets competing against each other?",
+  "expected": "page:Réseaux antagonistes génératifs",
+  "bm25": {
+   "titles": [
+    "Apprentissage auto-supervisé",
+    "Réseaux antagonistes génératifs",
+    "Intelligence artificielle générative",
+    "Apprentissage auto-supervisé"
+   ],
+   "hit": true,
+   "rank": 2
+  },
+  "embeddings": {
+   "titles": [
+    "Réseaux antagonistes génératifs",
+    "Réseaux antagonistes génératifs",
+    "Apprentissage par renforcement",
+    "Apprentissage par renforcement"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Which company is behind the Llama family of models?",
+  "expected": "page:LLaMA",
+  "bm25": {
+   "titles": [
+    "LLaMA",
+    "LLaMA",
+    "Grand modèle de langage",
+    "LLaMA"
+   ],
+   "hit": true,
+   "rank": 1
+  },
+  "embeddings": {
+   "titles": [
+    "LLaMA",
+    "LLaMA",
+    "LLaMA",
+    "LLaMA"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Comment une machine apprend-elle seule en étant punie ou félicitée ?",
+  "expected": "page:Apprentissage par renforcement",
+  "bm25": {
+   "titles": [
+    "ChatGPT",
+    "Apprentissage par renforcement",
+    "Grand modèle de langage",
+    "Intelligence artificielle générative"
+   ],
+   "hit": true,
+   "rank": 2
+  },
+  "embeddings": {
+   "titles": [
+    "Apprentissage par renforcement",
+    "Apprentissage par renforcement",
+    "Apprentissage par renforcement",
+    "Apprentissage par renforcement"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Quel logiciel transforme une phrase en tableau ou en photo ?",
+  "expected": "page:DALL-E",
+  "bm25": {
+   "titles": [
+    "Apprentissage par renforcement",
+    "Réseaux antagonistes génératifs",
+    "ChatGPT",
+    "DALL-E"
+   ],
+   "hit": true,
+   "rank": 4
+  },
+  "embeddings": {
+   "titles": [
+    "DALL-E",
+    "DALL-E",
+    "Google Gemini",
+    "ChatGPT"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Comment un modèle apprend-il sans que des humains annotent les données ?",
+  "expected": "page:Apprentissage auto-supervisé",
+  "bm25": {
+   "titles": [
+    "ChatGPT",
+    "ChatGPT",
+    "DALL-E",
+    "Apprentissage par renforcement"
+   ],
+   "hit": false,
+   "rank": null
+  },
+  "embeddings": {
+   "titles": [
+    "Apprentissage par renforcement",
+    "Apprentissage auto-supervisé",
+    "Transformeur génératif préentraîné",
+    "Intelligence artificielle générative"
+   ],
+   "hit": true,
+   "rank": 2
+  }
+ },
+ {
+  "question": "Combien de GPU A100 ont servi à entraîner le modèle ?",
+  "expected": "A100",
+  "bm25": {
+   "titles": [
+    "Grand modèle de langage",
+    "Grand modèle de langage",
+    "Stable Diffusion",
+    "Grand modèle de langage"
+   ],
+   "hit": true,
+   "rank": 2
+  },
+  "embeddings": {
+   "titles": [
+    "DALL-E",
+    "Apprentissage auto-supervisé",
+    "Google Gemini",
+    "Stable Diffusion"
+   ],
+   "hit": true,
+   "rank": 4
+  }
+ },
+ {
+  "question": "Que s'est-il passé le 18 avril 2024 ?",
+  "expected": "18 avril 2024",
+  "bm25": {
+   "titles": [
+    "LLaMA",
+    "Intelligence artificielle générative",
+    "Intelligence artificielle générative",
+    "Apprentissage par renforcement"
+   ],
+   "hit": true,
+   "rank": 1
+  },
+  "embeddings": {
+   "titles": [
+    "LLaMA",
+    "Intelligence artificielle générative",
+    "Google Gemini",
+    "Google Gemini"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Qu'est-ce que LAION-Aesthetics V2 ?",
+  "expected": "LAION-Aesthetics",
+  "bm25": {
+   "titles": [
+    "Stable Diffusion",
+    "Intelligence artificielle générative",
+    "Apprentissage par renforcement",
+    "Stable Diffusion"
+   ],
+   "hit": true,
+   "rank": 1
+  },
+  "embeddings": {
+   "titles": [
+    "Midjourney",
+    "Stable Diffusion",
+    "Midjourney",
+    "Apprentissage auto-supervisé"
+   ],
+   "hit": true,
+   "rank": 2
+  }
+ },
+ {
+  "question": "Sur quelle architecture repose Stable Cascade ?",
+  "expected": "Würstchen",
+  "bm25": {
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "DALL-E",
+    "Grand modèle de langage"
+   ],
+   "hit": true,
+   "rank": 1
+  },
+  "embeddings": {
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Stable Diffusion"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ },
+ {
+  "question": "Que dit la licence OpenRAIL-M ?",
+  "expected": "OpenRAIL-M",
+  "bm25": {
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "DALL-E",
+    "Stable Diffusion"
+   ],
+   "hit": true,
+   "rank": 1
+  },
+  "embeddings": {
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Intelligence artificielle générative",
+    "LLaMA"
+   ],
+   "hit": true,
+   "rank": 1
+  }
+ }
+]

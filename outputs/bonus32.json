@@ -1,0 +1,26 @@
+{
+ "first": {
+  "question": "Qu'est-ce que LLaMA ?",
+  "answer": "LLaMA est une famille de grands modèles de langage développé par Meta et rendu publiquement accessible."
+ },
+ "without": {
+  "question": "Et qui l'a créé ?",
+  "answer": "Je ne sais pas.",
+  "titles": [
+   "ChatGPT",
+   "Réseaux antagonistes génératifs",
+   "Intelligence artificielle générative",
+   "Intelligence artificielle générative"
+  ]
+ },
+ "with": {
+  "rewritten": "Qui a créé LLaMA ?",
+  "answer": "Meta a créé LLaMA.",
+  "titles": [
+   "LLaMA",
+   "LLaMA",
+   "Intelligence artificielle générative",
+   "LLaMA"
+  ]
+ }
+}

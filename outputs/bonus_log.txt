@@ -1,0 +1,118 @@
+=== 29 : multi-query + RRF
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+recherche simple             contexte 5/5   réponse 5/5     2962 car. de contexte   4.9 s/question
+multi-query + RRF            contexte 5/5   réponse 5/5     2962 car. de contexte   6.3 s/question
+Cite tous les modèles de la famille Gemini.
+  reformulations : ['Quels sont les modèles de la famille Gemini ?', 'Quels sont les différents modèles de la famille Gemini ?', 'Quels modèles sont inclus dans la famille Gemini ?']
+  simple : ['Google Gemini', 'Google Gemini', 'Google Gemini', 'Google Gemini']
+    Gemini 1.5 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.5 Flash-Lite.
+  multi  : ['Google Gemini', 'Google Gemini', 'Google Gemini', 'Google Gemini']
+    Les modèles de la famille Gemini sont :
+- Gemini Nano
+- Gemini Pro
+- Gemini Ultra
+- Gemini 1.5 Pro
+- Gemini 2.5 (Pro, Flash et Flash-Lite)
+Quel modèle a été publié en premier : DALL-E ou Stable Diffusion ?
+  reformulations : ['Quel modèle a été le premier à être publié entre DALL-E et Stable Diffusion ?', 'Quel modèle, entre DALL-E et Stable Diffusion, a été publié en premier ?', 'Entre DALL-E et Stable Diffusion, quel modèle a été publié en premier ?']
+  simple : ['DALL-E', 'DALL-E', 'DALL-E', 'Stable Diffusion']
+    DALL-E a été révélé par OpenAI le 5 janvier 2021.
+  multi  : ['DALL-E', 'DALL-E', 'Stable Diffusion', 'DALL-E']
+    DALL-E a été révélé par OpenAI le 5 janvier 2021.
+Quelle est la différence entre un GAN et un modèle de diffusion ?
+  reformulations : ['Quelles sont les distinctions entre un GAN et un modèle de diffusion ?', 'Comment se différencient un GAN et un modèle de diffusion ?', "En quoi un GAN diffère-t-il d'un modèle de diffusion ?"]
+  simple : ['Intelligence artificielle générative', 'Apprentissage auto-supervisé', 'Réseaux antagonistes génératifs', 'Intelligence artificielle générative']
+    Un GAN (réseau antagoniste génératif) est composé de deux parties : un réseau générateur qui crée de nouveaux échantillons de données, et un réseau discriminateur qui évalue si ces échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans un processus concurrentiel, où le générateur essaie de produire des échantillons de meilleure qualité et plus réalistes, tandis que le discriminateur s'efforce d'identifier avec précision les faux échantillons.
+Un modèle de diffusion, comme Stable Diffusion, consiste à débruiter une image de façon à y faire apparaître le motif demandé, même si celui-ci est absent de l'image de départ.
+  multi  : ['Intelligence artificielle générative', 'Apprentissage auto-supervisé', 'Réseaux antagonistes génératifs', 'Intelligence artificielle générative']
+    Un GAN (réseau antagoniste génératif) est composé de deux parties : un réseau générateur qui crée de nouveaux échantillons de données, et un réseau discriminateur qui évalue si ces échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans un processus concurrentiel, où le générateur essaie de produire des échantillons de meilleure qualité et plus réalistes, tandis que le discriminateur s'efforce d'identifier avec précision les faux échantillons.
+Un modèle de diffusion, comme Stable Diffusion, consiste à débruiter une image de façon à y faire apparaître le motif demandé, même si celui-ci est absent de l'image de départ.
+→ outputs/bonus29.json
+=== 31 : similarité contre MMR
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+similarité                   contexte 5/5   réponse 5/5     2962 car. de contexte   3.4 s/question
+MMR (lambda 0,5)             contexte 5/5   réponse 5/5     2775 car. de contexte   3.6 s/question
+Cite tous les modèles de la famille Gemini.
+  similarité (1 pages) : ['Google Gemini', 'Google Gemini', 'Google Gemini', 'Google Gemini']
+    Gemini 1.5 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.5 Flash-Lite.
+  MMR        (2 pages) : ['Google Gemini', 'Google Gemini', 'Google Gemini', 'Stable Diffusion']
+    Gemini 1.5 Flash et Gemini 1.5 Pro.
+Quel modèle a été publié en premier : DALL-E ou Stable Diffusion ?
+  similarité (2 pages) : ['DALL-E', 'DALL-E', 'DALL-E', 'Stable Diffusion']
+    DALL-E a été révélé par OpenAI le 5 janvier 2021.
+  MMR        (2 pages) : ['DALL-E', 'Stable Diffusion', 'DALL-E', 'Stable Diffusion']
+    Je ne sais pas.
+Quelle est la différence entre un GAN et un modèle de diffusion ?
+  similarité (3 pages) : ['Intelligence artificielle générative', 'Apprentissage auto-supervisé', 'Réseaux antagonistes génératifs', 'Intelligence artificielle générative']
+    Un GAN (réseau antagoniste génératif) est composé de deux parties : un réseau générateur qui crée de nouveaux échantillons de données, et un réseau discriminateur qui évalue si ces échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans un processus concurrentiel, où le générateur essaie de produire des échantillons de meilleure qualité et plus réalistes, tandis que le discriminateur s'efforce d'identifier avec précision les faux échantillons.
+Un modèle de diffusion, comme Stable Diffusion, consiste à débruiter une image de façon à y faire apparaître le motif demandé, même si celui-ci est absent de l'image de départ.
+  MMR        (4 pages) : ['Intelligence artificielle générative', 'Apprentissage auto-supervisé', 'Réseaux antagonistes génératifs', 'Stable Diffusion']
+    Les réseaux antagonistes génératifs (GAN) sont composés de deux parties : un réseau générateur créant de nouveaux échantillons de données, et un réseau discriminateur, qui évalue si les échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans le cadre d'un processus concurrentiel, le réseau générateur essayant continuellement de produire des échantillons de meilleure qualité et plus réalistes, tandis que le réseau discriminateur s'efforce d'identifier avec précision les faux échantillons.
+Les modèles de diffusion, comme Stable Diffusion, consistent à débruiter une image de façon à y faire apparaître le motif demandé alors que celui-ci est absent de l'image de départ.
+→ outputs/bonus31.json
+=== 32 : mémoire conversationnelle
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+Qu'est-ce que LLaMA ? → LLaMA est une famille de grands modèles de langage développé par Meta et rendu publiquement accessible.
+Sans mémoire : « Et qui l'a créé ? » → ['ChatGPT', 'Réseaux antagonistes génératifs', 'Intelligence artificielle générative', 'Intelligence artificielle générative']
+  Je ne sais pas.
+Avec mémoire : « Qui a créé LLaMA ? » → ['LLaMA', 'LLaMA', 'Intelligence artificielle générative', 'LLaMA']
+  Meta a créé LLaMA.
+→ outputs/bonus32.json
+=== 33 : citations [n]
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+Qui a inventé les réseaux antagonistes génératifs, et dans quelles circonstances ?
+Les réseaux antagonistes génératifs ont été introduits par Goodfellow et al. en 2014 [1].
+Passages : [1] Réseaux antagonistes génératifs, [2] Réseaux antagonistes génératifs, [3] Réseaux antagonistes génératifs, [4] Intelligence artificielle générative
+Quelles entreprises ont été poursuivies en justice par des artistes, et pourquoi ?
+Stability AI, Midjourney et DeviantArt ont été poursuivies en justice par des artistes. Les artistes ont affirmé que ces sociétés avaient violé les droits de millions d'artistes en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web sans le consentement des artistes créateurs [1][2].
+Passages : [1] Stable Diffusion, [2] Midjourney, [3] Intelligence artificielle générative, [4] Réseaux antagonistes génératifs
+→ outputs/bonus33.json
+=== 34 : nombre de tokens et coût
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+Par question : 801 tokens en entrée, 23 en sortie
+Indexation : 57143 tokens à vectoriser (55315 sans le chevauchement)
+→ outputs/bonus34.json
+=== 30 : chunk_size x k
+Indexation de 1259 chunks avec bge-m3...
+chunk 300, k = 2             contexte 4/5   réponse 4/5      484 car. de contexte   2.3 s/question
+chunk 300, k = 4             contexte 4/5   réponse 5/5      989 car. de contexte   2.6 s/question
+chunk 300, k = 8             contexte 4/5   réponse 4/5     2052 car. de contexte   3.8 s/question
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+chunk 1000, k = 2            contexte 4/5   réponse 4/5     1510 car. de contexte   1.7 s/question
+chunk 1000, k = 4            contexte 5/5   réponse 5/5     2962 car. de contexte   4.5 s/question
+chunk 1000, k = 8            contexte 5/5   réponse 5/5     6056 car. de contexte   6.8 s/question
+Indexation de 185 chunks avec bge-m3...
+chunk 2000, k = 2            contexte 5/5   réponse 5/5     2857 car. de contexte   6.0 s/question
+chunk 2000, k = 4            contexte 5/5   réponse 5/5     6084 car. de contexte   6.9 s/question
+chunk 2000, k = 8            contexte 5/5   réponse 5/5    12390 car. de contexte   11.9 s/question
+→ outputs/bonus30.json
+=== 36 : modèles locaux (chat et embeddings)
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+mistral-small:24b            contexte 5/5   réponse 5/5     2962 car. de contexte   2.3 s/question
+qwen2.5:7b                   contexte 5/5   réponse 4/5     2962 car. de contexte   2.3 s/question
+mistral:7b                   contexte 5/5   réponse 5/5     2962 car. de contexte   3.1 s/question
+llama3.1:8b-instruct-q8_0    contexte 5/5   réponse 5/5     2962 car. de contexte   3.9 s/question
+Base existante rechargée : 375 chunks (wikipedia_ia_bge-m3_1000_200)
+embeddings bge-m3       page attendue retrouvée 5/5   faits attendus dans le contexte 5/5
+Indexation de 375 chunks avec all-minilm...
+embeddings all-minilm   page attendue retrouvée 5/5   faits attendus dans le contexte 4/5
+→ outputs/bonus36.json
+=== 37 : évaluation automatique (rappel du contexte, exactitude, fidélité)
+Base existante rechargée : 1259 chunks (wikipedia_ia_bge-m3_300_60)
+avec la consigne   contexte 4/6   réponse exacte 4/6   fidèle au contexte 6/6
+   ctx=o rep=o fid=o  Qui a fondé Midjourney ? → 'David Holz.'
+   ctx=o rep=o fid=o  Qui a inventé les réseaux antagonistes génératifs, et en quelle année ? → 'Les réseaux antagonistes génératifs ont été introduits par Goodfellow et al. en 2014.'
+   ctx=o rep=o fid=o  Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ? → 'Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.'
+   ctx=- rep=- fid=o  Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ? → 'Je ne sais pas.'
+   ctx=o rep=o fid=o  En quelles tailles la version initiale de LLaMA a-t-elle été publiée ? → 'La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramè'
+   ctx=- rep=- fid=o  Qui a fondé l'entreprise Anthropic ? → 'Je ne sais pas.'
+Base existante rechargée : 1259 chunks (wikipedia_ia_bge-m3_300_60)
+sans la consigne   contexte 4/6   réponse exacte 6/6   fidèle au contexte 4/6
+   ctx=o rep=o fid=o  Qui a fondé Midjourney ? → 'Midjourney a été fondée par David Holz, qui est également le cofondateur de Leap Motion.'
+   ctx=o rep=o fid=o  Qui a inventé les réseaux antagonistes génératifs, et en quelle année ? → 'Les réseaux antagonistes génératifs (GANs) ont été inventés par Ian Goodfellow et ses collègues en 2014.'
+   ctx=o rep=o fid=o  Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ? → 'Stable Diffusion a été entraîné sur 256 GPU Nvidia A100, pour un coût total de 600 000 $.'
+   ctx=- rep=o fid=-  Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ? → 'En décembre 2023, Google a annoncé trois modèles dans la suite Gemini :\n\n1. **Gemini Nano** : Conçu pour les a'
+   ctx=o rep=o fid=o  En quelles tailles la version initiale de LLaMA a-t-elle été publiée ? → 'La version initiale de LLaMA a été publiée en février 2023 en quatre tailles différentes : 7, 13, 33 et 65 mil'
+   ctx=- rep=o fid=-  Qui a fondé l'entreprise Anthropic ? → "Anthropic a été fondée par Dario Amodei et Daniela Amodei, ainsi que par d'autres anciens chercheurs d'OpenAI,"
+→ outputs/bonus37.json

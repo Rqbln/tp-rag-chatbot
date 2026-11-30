@@ -1,0 +1,102 @@
+{
+ "avec la consigne": [
+  {
+   "question": "Qui a fondé Midjourney ?",
+   "answer": "David Holz.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+   "answer": "Les réseaux antagonistes génératifs ont été introduits par Goodfellow et al. en 2014.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+   "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+   "answer": "Je ne sais pas.",
+   "faithful": true,
+   "context_ok": false,
+   "answer_ok": false,
+   "page_ok": true
+  },
+  {
+   "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+   "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a fondé l'entreprise Anthropic ?",
+   "answer": "Je ne sais pas.",
+   "faithful": true,
+   "context_ok": false,
+   "answer_ok": false,
+   "page_ok": false
+  }
+ ],
+ "sans la consigne": [
+  {
+   "question": "Qui a fondé Midjourney ?",
+   "answer": "Midjourney a été fondée par David Holz, qui est également le cofondateur de Leap Motion.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+   "answer": "Les réseaux antagonistes génératifs (GANs) ont été inventés par Ian Goodfellow et ses collègues en 2014.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+   "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100, pour un coût total de 600 000 $.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+   "answer": "En décembre 2023, Google a annoncé trois modèles dans la suite Gemini :\n\n1. **Gemini Nano** : Conçu pour les appareils mobiles et les applications nécessitant une faible consommation de ressources.\n2. **Gemini Pro** : Destiné à des tâches plus complexes et à des applications nécessitant des performances élevées.\n3. **Gemini Ultra** : Le modèle le plus avancé, capable de gérer des tâches extrêmement complexes et de traiter de grandes quantités de données de manière polyvalente.\n\nCes modèles sont conçus pour offrir une gamme de capacités allant de la génération de texte à la compréhension et à la manipulation de divers types de données, y compris les images, les sons et les vidéos.",
+   "faithful": false,
+   "context_ok": false,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+   "answer": "La version initiale de LLaMA a été publiée en février 2023 en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+   "faithful": true,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a fondé l'entreprise Anthropic ?",
+   "answer": "Anthropic a été fondée par Dario Amodei et Daniela Amodei, ainsi que par d'autres anciens chercheurs d'OpenAI, dont Tom Brown et Jack Clark. L'entreprise s'est concentrée sur le développement de modèles d'intelligence artificielle générative, notamment le modèle Claude.",
+   "faithful": false,
+   "context_ok": false,
+   "answer_ok": true,
+   "page_ok": false
+  }
+ ]
+}

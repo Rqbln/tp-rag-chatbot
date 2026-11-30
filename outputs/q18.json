@@ -1,0 +1,202 @@
+[
+ {
+  "question": "Quelle est la différence entre Midjourney et DALL-E ?",
+  "answer": "Midjourney et DALL-E sont tous deux des programmes d'intelligence artificielle générative qui créent des images à partir de descriptions textuelles. Cependant, Midjourney est souvent présentée comme produisant des images plus artistiques et créatives que DALL-E. Midjourney utilise des réseaux de neurones artificiels et un modèle de diffusion, tandis que DALL-E utilise une version à 12 milliards de paramètres du modèle de langage GPT-3 pour interpréter les entrées en langage naturel et générer les images demandées.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Midjourney",
+   "https://fr.wikipedia.org/wiki/DALL-E"
+  ],
+  "titles": [
+   "Midjourney",
+   "DALL-E",
+   "DALL-E",
+   "DALL-E"
+  ],
+  "seconds": 10.6,
+  "chunks": [
+   {
+    "title": "Midjourney",
+    "text": "Midjourney (qui mot à mot signifie voyage intermédiaire) est un laboratoire de recherche indépendant qui produit un programme d'intelligence artificielle générative du même nom. Ce programme permet de créer des images à partir de descriptions textuelles, suivant un fonctionnement similaire à celui de DALL-E d'OpenAI. Il est basé sur des réseaux de neurones artificiels et un modèle de diffusion, utilisant des algorithmes d’apprentissage automatique et de traitement du langage naturel pour comprendre les prompts (demandes) des utilisateurs. Les modèles de diffusion permettent à l'IA de générer des images à partir d'un nuage de points en y ajoutant progressivement des détails, tandis que les transformateurs aident à interpréter et à générer des réponses visuelles précises. Midjourney est l'une des deux grandes IA génératrices d'images, l'autre étant DALL-E. Midjourney est souvent présentée comme produisant des images plus artistiques et créatives que DALL-E."
+   },
+   {
+    "title": "DALL-E",
+    "text": "DALL-E (ou DALL·E), prononcé [da.li], est un programme d'intelligence artificielle générative, qui produit des images à partir de descriptions textuelles.\nMicrosoft a implémenté le modèle dans l'outil Image Creator de Bing et prévoit de l'implémenter dans son application Designer.\nDALL-E utilise une version à 12 milliards de paramètres du modèle de langage GPT-3 pour interpréter les entrées (commandes) en langage naturel, et générer les images demandées. Il peut créer des images d'objets réalistes ou des objets qui n'existent pas dans la réalité.\n\n\n== Spécificité ==\nDepuis les années 2000, de nombreux réseaux de neurones ont pu générer des images réalistes. La spécificité de DALL-E est de pouvoir les générer à partir d'invites en langage naturel, qu'il « comprend », et « il échoue rarement »."
+   },
+   {
+    "title": "DALL-E",
+    "text": "DALL-E a généré des capacités de raisonnement visuel suffisantes pour résoudre les matrices de Raven (tests visuels souvent administrés aux humains pour mesurer l'intelligence).\nDALL-E a une compréhension des tendances visuelles et de conception ; selon ExtremeTech, « vous pouvez demander à DALL-E de produire une image de téléphone ou d'un aspirateur correspondant à un moment particulier du temps de temps spécifiée, et il comprendra comment ces objets ont changé ». Engadget a également noté sa capacité inhabituelle à « comprendre comment les téléphones et autres objets changent avec le temps ». DALL-E a été décrit, avec d'autres « IA étroites » comme AlphaGo, AlphaFold et GPT-3 comme « [générant] de l'intérêt pour savoir si et comment l'intelligence artificielle générale peut être atteinte ».\nDALL-E a été décrit comme « remarquablement robuste à de tels changements » et fiable dans la production d'images pour une grande variété de descriptions arbitraires."
+   },
+   {
+    "title": "DALL-E",
+    "text": "Selon Stable Diffusion, DALL-E créait déjà environ deux millions d’images par jour lors de la phase tests. Quand la plate-forme a atteint un million d’utilisateurs (mi-septembre 2022) Emad Mostaque a estimé que le seuil d'un milliard d’images par jour devrait être atteint « plutôt tôt que tard », surtout quand la possibilité de faire des animations sera activée. Peter Welinder, vice-président des produits et des partenariats d’OpenAI, a estimé lors du MIT Technology Review en juillet 2022 que DALL-E pourrait même un jour prochain dépasser ChatGPT 3 en intérêt.\nUne concurrence existe ou émerge, avec notamment DALL-E Mini, puis Craiyon (générateur d’images de moindre qualité mais gratuit) ou Midjourney et Stable Diffusion (qui sont eux de meilleure qualité). Google développe aussi, secrètement Imagen.\nLa société mère de DALL-E, OpenAI, s'attend à ce que l'art assisté par intelligence artificielle croisse très rapidement en volume et en créativité."
+   }
+  ]
+ },
+ {
+  "question": "Combien de paramètres compte le plus gros modèle LLaMA ?",
+  "answer": "Le plus gros modèle LLaMA compte 405 milliards de paramètres.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/LLaMA"
+  ],
+  "titles": [
+   "LLaMA",
+   "LLaMA",
+   "LLaMA",
+   "LLaMA"
+  ],
+  "seconds": 4.8,
+  "chunks": [
+   {
+    "title": "LLaMA",
+    "text": "LLaMA (Large Language Model Meta AI) est une famille de grands modèles de langage développé par Meta et rendu publiquement accessible. Deux autres versions du modèle plus spécifiques, optimisées à partir de LLaMA, ont également été publiées par Meta : un agent conversationnel, appelé Llama Chat, et un assistant de programmation, Code Llama. D'autres modèles de tels que Alpaca ont également vu le jour en entrainant les poids de Llama sur de nouvelles données.\n\n\n== Origine du nom ==\nLLaMA est l'acronyme de Large Language Model Meta AI (Grand modèle de Language Meta IA en français). Cet acronyme est l'homographe du nom anglais (lui-même emprunté au quechua, via l'espagnol) du lama, un camélidé sud-américain. Cette ressemblance est probablement souhaitée pour une meilleure mémorabilité.\nDe ce choix de nom est dérivé celui d'Alpaca, l'agent conversationnel basé sur LLaMA, car l'alpaga (alpaca en anglais) est un autre camélidé d'Amérique du Sud.\n\n\n== Versions sorties =="
+   },
+   {
+    "title": "LLaMA",
+    "text": "Tout comme tous les autres grands modèles linguistiques actuels (août 2024), il nécessite que ces paramètres (poids) soient stockés dans la mémoire vive, pour s'exécuter à une vitesse raisonnable, ce qui rend les grands modèles souvent inaccessibles pour des ordinateurs personnels. Certains services en ligne proposent de passer par leur serveur pour utiliser LLaMA."
+   },
+   {
+    "title": "LLaMA",
+    "text": "=== Llama 3 ===\nLe 18 avril 2024, Meta lança Llama 3 en version 8 et 70 milliards de paramètres. Ces modèles furent pré-entraînés sur environ 15 billions de jetons de texte provenant de « sources disponibles publiquement », les modèles d'instructions étant fine-tunés sur « des ensembles de données d'instructions disponibles publiquement, ainsi que sur plus de 10 millions d'exemples annotés par des humains ». Meta prévoit de sortir des modèles multimodaux, des modèles capables de converser dans plusieurs langues, et des modèles avec des fenêtres de contexte plus larges. Une version de 405 milliards de paramètres est annoncée à la mi-2024.\nTrois sous-versions de Llama 3 sont ensuite lancées par Meta :"
+   },
+   {
+    "title": "LLaMA",
+    "text": "LLaMA se présente comme un modèle ouvert, mais ni le code d'entrainement ni les données d'entrainement ne le sont, ce qui fait préférer le terme de « poids ouverts ». Le dépôt contient le code source d'inférence et de la documentation (guide de l'utilisateur, guide de l'utilisateur responsable et model card) permettant une bonne utilisation du modèle. Utiliser LLaMA implique d'accepter les termes de la licence de LLaMA qui notamment interdit certains cas d'utilisation du modèle. En respectant les termes de la licence, il est possible d'utiliser, de reproduire, de distribuer, de copier, de créer des œuvres dérivées et d'apporter des modifications aux différents composants de LLaMA mis à disposition, y compris pour une activité lucrative."
+   }
+  ]
+ },
+ {
+  "question": "Quel est le premier modèle GPT, et quand est-il sorti ?",
+  "answer": "Le premier modèle GPT, appelé GPT-1, est sorti en 2018.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/DALL-E",
+   "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+   "https://fr.wikipedia.org/wiki/Transformeur_génératif_préentraîné",
+   "https://fr.wikipedia.org/wiki/ChatGPT"
+  ],
+  "titles": [
+   "DALL-E",
+   "Intelligence artificielle générative",
+   "Transformeur génératif préentraîné",
+   "ChatGPT"
+  ],
+  "seconds": 4.6,
+  "chunks": [
+   {
+    "title": "DALL-E",
+    "text": "== Architecture ==\n\nLe modèle baptisé Generative Pre-trained Transformer (GPT) a d'abord été développé par OpenAI, en 2018, en utilisant l'architecture Transformeur. La première itération, GPT, a été mise à l'échelle pour produire GPT-2 en 2019 ; et en 2020, il a été de nouveau mis à l'échelle pour produire GPT-3, avec 175 milliards de paramètres.\nLe modèle de DALL-E est une implémentation multimodale de GPT-3 avec 12 milliards de paramètres qui « échange du texte contre des pixels », entraînés sur des paires texte-image provenant d'Internet.\nIl utilise l'apprentissage en mode zero-shot (Zero-shot learning : c'est-à-dire sans recours à des données d'apprentissage préalable pour générer une image à partir de la description et des indices qui lui sont directement fournis en consigne).\nDALL-E génère plusieurs images en réponse aux invites.\n\n\n== Performance =="
+   },
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "En 2017, l'architecture transformeur a permis de réaliser de nouvelles avancées dans la modélisation générative par rapport aux précédents réseaux LSTM (long short-term memory, signifiant mémoire à long et court terme). Ces avancées ont conduit au développement de modèles transformeur génératifs préentraînés (generative pre-trained transformer, GPT), à commencer par GPT-1 en 2018."
+   },
+   {
+    "title": "Transformeur génératif préentraîné",
+    "text": "Un transformeur génératif préentraîné (ou GPT, de l’anglais generative pre-trained transformer) est un type de grand modèle de langage basé sur l'architecture transformeur. Le « préapprentissage » consiste à prédire le prochain mot dans une séquence de texte. Répété pour de vastes corpus de données textuelles, cet apprentissage permet ensuite au modèle de générer du texte semblable."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "=== GPT Store ===\nEn janvier 2024, OpenAI lance le « GPT Store », qui permet de créer et de partager des agents conversationnels personnalisés. La société prévoyait initialement de lancer le magasin en novembre 2023, mais cela a été retardé. Au lancement, le GPT Store propose plus de 3 millions de chatbots personnalisés. Les chatbots disponibles via le magasin sont développés en utilisant le système GPT Builder d'OpenAI. Le développement de chatbots sur la plateforme ne nécessite pas de compétences en programmation. Deux jours après son lancement, le GPT Store offre de nombreuses versions de bots de type «petite amie virtuelle», ce qui est contraire aux conditions d'utilisation d'OpenAI."
+   }
+  ]
+ },
+ {
+  "question": "Quelles entreprises ont été poursuivies en justice par des artistes, et pourquoi ?",
+  "answer": "Les entreprises poursuivies en justice par des artistes sont Stability AI, Midjourney et DeviantArt. Les artistes Sarah Andersen, Kelly McKernan et Karla Ortiz ont intenté une action en justice contre ces entreprises en janvier 2023, affirmant que ces sociétés avaient violé les droits de « millions d'artistes » en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web « sans le consentement des artistes créateurs ».",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Stable_Diffusion",
+   "https://fr.wikipedia.org/wiki/Midjourney",
+   "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs"
+  ],
+  "titles": [
+   "Stable Diffusion",
+   "Midjourney",
+   "Intelligence artificielle générative",
+   "Réseaux antagonistes génératifs"
+  ],
+  "seconds": 9.8,
+  "chunks": [
+   {
+    "title": "Stable Diffusion",
+    "text": "== Poursuites en justice ==\nEn janvier 2023, trois artistes — Sarah Andersen, Kelly McKernan et Karla Ortiz — intentent une action en justice contre Stability AI, Midjourney et DeviantArt, créateurs des générateurs d'art Stable Diffusion, Midjourney et DreamUp, affirmant que ces sociétés avaient bafoué les droits de « millions d'artistes » en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web « sans le consentement des artistes créateurs ».\nLe juge de district américain William Orrick III rejette certaines des revendications de l'action collective, y compris toutes les allégations dirigées contre Midjourney et DeviantArt. Il indique que les artistes peuvent amender leur plainte contre les deux entreprises, dont les systèmes utilisent la technologie de texte à image Stable Diffusion de Stability."
+   },
+   {
+    "title": "Midjourney",
+    "text": "Dans ce cas, les organisateurs du concours en ont changé les modalités pour l'année suivante.\nEn janvier 2023, trois artistes — Sarah Andersen, Kelly McKernan et Karla Ortiz — intentent une action en justice contre Stability AI (créateur de Stable Diffusion), Midjourney et DeviantArt, créateurs des générateurs d'art par intelligence artificielle Stable Diffusion, Midjourney et DreamUp, affirmant que ces sociétés ont violé les droits de millions d'artistes en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraits du Web « sans le consentement des artistes originaux ». De nombreux artistes s'estiment spoliés ou craignent de le devenir, deepfakes, manipulation de l'opinion, de plus en plus de voix s'élèvent pour que leur usage soit contrôlé et réglementé."
+   },
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "Aux États-Unis, le 15 mars 2023, l'United States Copyright Office (USCO), qui est responsable de l'enregistrement des droits d'auteur dans le pays, a annoncé qu'elle refuserait le dépôt d'œuvres uniquement générées par des intelligences artificielles. Cette décision a considéré que l'image Théâtre d’opéra spatial générée par Midjourney après 624 prompts manque de l'empreinte d'auteur humain nécessaire à sa protection par le droit d'auteur. Cette position est confirmée par la Cour suprême des États-Unis en mars 2026, lorsqu'elle refuse de se saisir du dossier opposant le chercheur Stephen Thaler au Bureau américain du copyright. Le guide publié par l'USCO en 2025 recommande que les dépôts de contenus générés par IA générative précisent leur nature, indique qu'en général, les réponses aux demandes d'utilisateurs n'ouvrent pas à la couverture par le droit d'auteur humain, et que la jurisprudence n'est pas claire quant à la légalité des contenus générés par IA génératives vis-à-vis du"
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "Au Japon, la société DataGrid utilise les réseaux antagonistes génératifs afin de générer des images de corps humains entiers.\nEn Espagne, l'artiste et programmeur Mario Klingemann utilise lui aussi les GANs dans sa démarche de création artistique avec son projet My Artificial Muse.\nDe même, l'artiste Emmanuel Guez utilise les GANs pour alimenter une série de portraits pour son projet Photo_ID.\nLe groupe allemand Lindemann utilise les GANs pour le clip vidéo de Ich weiß es nicht.\nL'utilisation de ces algorithmes en art peut être associé à un courant nommé le « GANisme ».\nEn 2026, Grégory Chatonsky créé la première oeuvre d'art public pérenne utilisant l'IA  dans le cadre d'Un été au Havre."
+   }
+  ]
+ },
+ {
+  "question": "Cite tous les modèles de la famille Gemini.",
+  "answer": "Gemini 1.5 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.5 Flash-Lite.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Google_Gemini"
+  ],
+  "titles": [
+   "Google Gemini",
+   "Google Gemini",
+   "Google Gemini",
+   "Google Gemini"
+  ],
+  "seconds": 5.7,
+  "chunks": [
+   {
+    "title": "Google Gemini",
+    "text": "== Description ==\nGemini désigne une famille de transformeurs génératifs préentraînés permettant notamment de générer du texte. Le terme désigne également l'assistant conversationnel qui utilise ces modèles.\n\n\n=== Multimodalité ===\n\nGemini a été annoncé en 2023 comme devant surpasser les modèles existants comme GPT-4, en pouvant traiter simultanément et de manière polyvalente divers types différents de données (texte, images, sons et vidéos). Il peut ainsi répondre à une large variété de demandes, comme la génération de textes écrits, d'images, de sons et de code ; l'analyse de flux vidéo, la création de modèles 3D complexes, l'analyse et l'interprétation de graphiques complexes, de cartes, etc.. L'architecture de Gemini comporte un encodeur et un décodeur. L'encodeur de Gemini convertit certains types de données en vecteurs, que le décodeur peut comprendre et utiliser pour la génération."
+   },
+   {
+    "title": "Google Gemini",
+    "text": "=== Gemini ===\nLe 8 février 2024, Google a annoncé renommer Bard en Gemini afin de refléter l'utilisation de la famille de modèles Gemini.\nLe 15 février 2024, Google lance une nouvelle version plus avancée nommée Gemini 1.5 Pro. C'est aussi le premier modèle capable de prendre jusqu'à 1 million de tokens en entrée, même si la limite est fixée à 128 000 tokens dans un premier temps."
+   },
+   {
+    "title": "Google Gemini",
+    "text": "En août 2024, Google introduit les « Gems », qui permettent de créer des versions personnalisées de Gemini que les utilisateurs définissent en fonction de leurs besoins. C'est une réponse au GPT Store de OpenAI ou au Copilot Studio de Microsoft, et l'un des nombreux efforts que déploie le groupe pour tenter d'attirer du public vers Gemini, alors que l'adoption des professionnels et développeurs restent très faible par rapport aux rivaux.\nEn mars 2025, Google annonce la sortie du modèle Gemini 2.5 (disponible en 3 versions : Pro, Flash et Flash-Lite), dont la déclinaison la plus puissante se retrouve directement en haut du classement de LMArena. Bénéficiant d'une fenêtre d'un million de token en entrée, le modèle domine encore actuellement les benchmarks scientifiques et mathématiques AIME et GPQA."
+   },
+   {
+    "title": "Google Gemini",
+    "text": "Mi-2023, Gemini est encore en phase d'entraînement, et testé pour sa sécurité. Comme c'était déjà le cas pour PaLM 2, Google propose plusieurs itérations du modèle, de tailles différentes, qui seront exploitées en fonction des avancées de l'IA, des besoins émis en interne par les services ou filiales de Google, puis par les utilisateurs et clients, et en fonction de contraintes spécifiques. Les versions de Gemini, en différentes tailles et capacités, pourraient être disponibles via le « Google Cloud Vertex AI » (anciennement « Google AI Platform »), une « plateforme d'apprentissage automatique, qui regroupe tous les services cloud de Google, permet de faciliter le déploiement et la maintenance des modèles d'IA ». Une version préliminaire de Gemini a été fournie à un petit groupe externe de développeurs et d'entreprises afin d'effectuer des tests."
+   }
+  ]
+ },
+ {
+  "question": "Quel modèle a été publié en premier : DALL-E ou Stable Diffusion ?",
+  "answer": "DALL-E a été révélé par OpenAI le 5 janvier 2021.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/DALL-E",
+   "https://fr.wikipedia.org/wiki/Stable_Diffusion"
+  ],
+  "titles": [
+   "DALL-E",
+   "DALL-E",
+   "DALL-E",
+   "Stable Diffusion"
+  ],
+  "seconds": 6.1,
+  "chunks": [
+   {
+    "title": "DALL-E",
+    "text": "Selon Stable Diffusion, DALL-E créait déjà environ deux millions d’images par jour lors de la phase tests. Quand la plate-forme a atteint un million d’utilisateurs (mi-septembre 2022) Emad Mostaque a estimé que le seuil d'un milliard d’images par jour devrait être atteint « plutôt tôt que tard », surtout quand la possibilité de faire des animations sera activée. Peter Welinder, vice-président des produits et des partenariats d’OpenAI, a estimé lors du MIT Technology Review en juillet 2022 que DALL-E pourrait même un jour prochain dépasser ChatGPT 3 en intérêt.\nUne concurrence existe ou émerge, avec notamment DALL-E Mini, puis Craiyon (générateur d’images de moindre qualité mais gratuit) ou Midjourney et Stable Diffusion (qui sont eux de meilleure qualité). Google développe aussi, secrètement Imagen.\nLa société mère de DALL-E, OpenAI, s'attend à ce que l'art assisté par intelligence artificielle croisse très rapidement en volume et en créativité."
+   },
+   {
+    "title": "DALL-E",
+    "text": "DALL-E (ou DALL·E), prononcé [da.li], est un programme d'intelligence artificielle générative, qui produit des images à partir de descriptions textuelles.\nMicrosoft a implémenté le modèle dans l'outil Image Creator de Bing et prévoit de l'implémenter dans son application Designer.\nDALL-E utilise une version à 12 milliards de paramètres du modèle de langage GPT-3 pour interpréter les entrées (commandes) en langage naturel, et générer les images demandées. Il peut créer des images d'objets réalistes ou des objets qui n'existent pas dans la réalité.\n\n\n== Spécificité ==\nDepuis les années 2000, de nombreux réseaux de neurones ont pu générer des images réalistes. La spécificité de DALL-E est de pouvoir les générer à partir d'invites en langage naturel, qu'il « comprend », et « il échoue rarement »."
+   },
+   {
+    "title": "DALL-E",
+    "text": "DALL-E a été révélé par OpenAI le 5 janvier 2021.\nEn 2020, OpenAI constate que « tout comme un grand modèle de transformeur entraîné sur le langage peut générer du texte cohérent, le même modèle exact entraîné sur des séquences de pixels peut générer une image cohérente ».\nL'image GPT a montré que le même type de réseau de neurones peut aussi être utilisé pour générer des images avec une haute fidélité. Selon OpenAi (janvier 2021) : « la manipulation de concepts visuels par le langage est désormais à portée de main ».\nEn avril 2022, OpenAI a annoncé DALL-E 2 (affirmant qu'il pouvait produire des images photoréalistes à partir de descriptions textuelles), ainsi qu'un éditeur permettant de simples modifications de la sortie. Lors de l'annonce, le logiciel était encore en phase de recherche, avec un accès limité à des utilisateurs bêta présélectionnés. Le modèle pouvait encore faire de graves erreurs, y compris des erreurs qu'aucun humain ne ferait."
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "En février 2024, Stability publie un modèle Stable Cascade construit sur l'architecture Würstchen. Il fonctionne dans un espace latent beaucoup plus petit. Alors que Stable Diffusion utilise un facteur de compression de 8, ce qui signifie qu'une image de 1024x1024 est encodée en 128x128, Stable Cascade atteint un facteur de compression de 42, ce qui signifie qu'il est possible d'encoder une image de 1024x1024 en 24x24. Ce type de modèle est bien adapté aux utilisations où l'efficacité est importante. Comme la version Turbo, sa licence est non-commerciale et elle est destinée à la recherche.\nLe 22 février 2024, Stability annonce la prochaine version de son modèle, Stable Diffusion 3."
+   }
+  ]
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "question": "Quelle est la capitale de l'Australie ?",
+  "answer": "La capitale de l'Australie est Canberra.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs",
+   "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+   "https://fr.wikipedia.org/wiki/ChatGPT",
+   "https://fr.wikipedia.org/wiki/Stable_Diffusion"
+  ],
+  "titles": [
+   "Réseaux antagonistes génératifs",
+   "Intelligence artificielle générative",
+   "ChatGPT",
+   "Stable Diffusion"
+  ],
+  "seconds": 5.1,
+  "chunks": [
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "== Histoire ==\nL'invention du concept actuel et son implémentation dans un prototype auraient eu lieu à Montréal, en 2014, lors d'une sortie au restaurant, par Ian Goodfellow. Ses confrères doctorants célébraient leur diplôme et lui demandèrent assistance pour résoudre un problème de synthèse d'image.\nDans la publication originale, il écrit: \"On peut comparer le modèle génératif à une équipe de faussaires qui tentent de produire de la fausse monnaie et de l'utiliser sans se faire repérer, tandis que le modèle discriminateur s'apparente à la police, qui tente de détecter la fausse monnaie. La rivalité dans ce jeu pousse les deux équipes à perfectionner leurs méthodes jusqu'à ce que les contrefaçons soient impossibles à distinguer des pièces authentiques.\""
+   },
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "Rishi Sunak (premier ministre britannique) a invité la communauté internationale à Bletchey park en novembre 2023 pour un premier sommet mondial en sûreté de l'IA, abordant notamment les risques existentiels liés à l'IA. Sunak propose la création d'un groupe d'experts internationaux, sur le modèle du GIEC, qui serait dans un premier temps chargé de publier un état des lieux de l'IA. Le 1er novembre, la Chine, les États-Unis, l'Union européenne et une vingtaine de pays ont signé la déclaration de Bletchley pour un développement « sûr » de l'intelligence artificielle. La veille, trois de ces pays (France, Allemagne et Italie) avaient signé à Rome un accord de coopération sur l'IA « dans le prolongement des efforts globaux déployés en faveur de la transition numérique et écologique »."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "=== Appel à la résiliation ===\nAfin de s'opposer au soutien financier de 25 millions de dollars apporté à Donald Trump par le président d’OpenAI Greg Brockman et sa femme, une initiative baptisée QuitGTP est lancée sur Reddit et incite les usagers de ChatGPT à résilier leur abonnement. Une autre motivation était d'entraver le travail de l’agence américaine de contrôle de l’immigration (ICE), qui utilisait un outil alimenté par GPT-4 pour recruter ses membres.\nEn février 2026, le Pentagone et l'administration de Donald Trump ont rejeté Anthropic, un concurrent d'OpenAI qui refuse d'autoriser l'utilisation de son modèle Claude pour la surveillance domestique de masse et les armes complètement autonomes. Peu de temps après, OpenAI annonce un accord avec le Pentagone. Sam Altman affirme que son accord inclut des restrictions similaires, mais le sujet est débattu et le mouvement de contestation prend de l'ampleur.\n\n\n== Interdictions =="
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "== Poursuites en justice ==\nEn janvier 2023, trois artistes — Sarah Andersen, Kelly McKernan et Karla Ortiz — intentent une action en justice contre Stability AI, Midjourney et DeviantArt, créateurs des générateurs d'art Stable Diffusion, Midjourney et DreamUp, affirmant que ces sociétés avaient bafoué les droits de « millions d'artistes » en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web « sans le consentement des artistes créateurs ».\nLe juge de district américain William Orrick III rejette certaines des revendications de l'action collective, y compris toutes les allégations dirigées contre Midjourney et DeviantArt. Il indique que les artistes peuvent amender leur plainte contre les deux entreprises, dont les systèmes utilisent la technologie de texte à image Stable Diffusion de Stability."
+   }
+  ]
+ },
+ {
+  "question": "Qui a fondé l'entreprise Anthropic ?",
+  "answer": "L'entreprise Anthropic a été fondée par Dario Amodei et Daniela Amodei. Ils ont créé Anthropic en 2021 avec l'objectif de développer des systèmes d'intelligence artificielle sûrs et fiables.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/ChatGPT",
+   "https://fr.wikipedia.org/wiki/Grand_modèle_de_langage",
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs"
+  ],
+  "titles": [
+   "ChatGPT",
+   "Grand modèle de langage",
+   "Réseaux antagonistes génératifs",
+   "Réseaux antagonistes génératifs"
+  ],
+  "seconds": 6.0,
+  "chunks": [
+   {
+    "title": "ChatGPT",
+    "text": "=== Appel à la résiliation ===\nAfin de s'opposer au soutien financier de 25 millions de dollars apporté à Donald Trump par le président d’OpenAI Greg Brockman et sa femme, une initiative baptisée QuitGTP est lancée sur Reddit et incite les usagers de ChatGPT à résilier leur abonnement. Une autre motivation était d'entraver le travail de l’agence américaine de contrôle de l’immigration (ICE), qui utilisait un outil alimenté par GPT-4 pour recruter ses membres.\nEn février 2026, le Pentagone et l'administration de Donald Trump ont rejeté Anthropic, un concurrent d'OpenAI qui refuse d'autoriser l'utilisation de son modèle Claude pour la surveillance domestique de masse et les armes complètement autonomes. Peu de temps après, OpenAI annonce un accord avec le Pentagone. Sam Altman affirme que son accord inclut des restrictions similaires, mais le sujet est débattu et le mouvement de contestation prend de l'ampleur.\n\n\n== Interdictions =="
+   },
+   {
+    "title": "Grand modèle de langage",
+    "text": "La méthode de l'IA constitutionnelle, conçue par l'entreprise Anthropic, comporte une étape d'apprentissage par renforcement, en plus de celle des réglages par instructions. Le but est là aussi de générer un modèle de préférences permettant ensuite d'entraîner d'autres modèles. La différence est que les données servant à entraîner ce modèle de préférences ne sont pas annotées manuellement par des humains. Ces données sont générées automatiquement par un modèle en évaluant quelles réponses satisfont le mieux une constitution donnée, qui est une liste de principes de conduite."
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "== Histoire ==\nL'invention du concept actuel et son implémentation dans un prototype auraient eu lieu à Montréal, en 2014, lors d'une sortie au restaurant, par Ian Goodfellow. Ses confrères doctorants célébraient leur diplôme et lui demandèrent assistance pour résoudre un problème de synthèse d'image.\nDans la publication originale, il écrit: \"On peut comparer le modèle génératif à une équipe de faussaires qui tentent de produire de la fausse monnaie et de l'utiliser sans se faire repérer, tandis que le modèle discriminateur s'apparente à la police, qui tente de détecter la fausse monnaie. La rivalité dans ce jeu pousse les deux équipes à perfectionner leurs méthodes jusqu'à ce que les contrefaçons soient impossibles à distinguer des pièces authentiques.\""
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "Au Japon, la société DataGrid utilise les réseaux antagonistes génératifs afin de générer des images de corps humains entiers.\nEn Espagne, l'artiste et programmeur Mario Klingemann utilise lui aussi les GANs dans sa démarche de création artistique avec son projet My Artificial Muse.\nDe même, l'artiste Emmanuel Guez utilise les GANs pour alimenter une série de portraits pour son projet Photo_ID.\nLe groupe allemand Lindemann utilise les GANs pour le clip vidéo de Ich weiß es nicht.\nL'utilisation de ces algorithmes en art peut être associé à un courant nommé le « GANisme ».\nEn 2026, Grégory Chatonsky créé la première oeuvre d'art public pérenne utilisant l'IA  dans le cadre d'Un été au Havre."
+   }
+  ]
+ },
+ {
+  "question": "Qui a fondé l'entreprise Anthropic ?",
+  "answer": "Je ne sais pas.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/ChatGPT",
+   "https://fr.wikipedia.org/wiki/Grand_modèle_de_langage",
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs"
+  ],
+  "titles": [
+   "ChatGPT",
+   "Grand modèle de langage",
+   "Réseaux antagonistes génératifs",
+   "Réseaux antagonistes génératifs"
+  ],
+  "seconds": 5.1,
+  "chunks": [
+   {
+    "title": "ChatGPT",
+    "text": "=== Appel à la résiliation ===\nAfin de s'opposer au soutien financier de 25 millions de dollars apporté à Donald Trump par le président d’OpenAI Greg Brockman et sa femme, une initiative baptisée QuitGTP est lancée sur Reddit et incite les usagers de ChatGPT à résilier leur abonnement. Une autre motivation était d'entraver le travail de l’agence américaine de contrôle de l’immigration (ICE), qui utilisait un outil alimenté par GPT-4 pour recruter ses membres.\nEn février 2026, le Pentagone et l'administration de Donald Trump ont rejeté Anthropic, un concurrent d'OpenAI qui refuse d'autoriser l'utilisation de son modèle Claude pour la surveillance domestique de masse et les armes complètement autonomes. Peu de temps après, OpenAI annonce un accord avec le Pentagone. Sam Altman affirme que son accord inclut des restrictions similaires, mais le sujet est débattu et le mouvement de contestation prend de l'ampleur.\n\n\n== Interdictions =="
+   },
+   {
+    "title": "Grand modèle de langage",
+    "text": "La méthode de l'IA constitutionnelle, conçue par l'entreprise Anthropic, comporte une étape d'apprentissage par renforcement, en plus de celle des réglages par instructions. Le but est là aussi de générer un modèle de préférences permettant ensuite d'entraîner d'autres modèles. La différence est que les données servant à entraîner ce modèle de préférences ne sont pas annotées manuellement par des humains. Ces données sont générées automatiquement par un modèle en évaluant quelles réponses satisfont le mieux une constitution donnée, qui est une liste de principes de conduite."
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "== Histoire ==\nL'invention du concept actuel et son implémentation dans un prototype auraient eu lieu à Montréal, en 2014, lors d'une sortie au restaurant, par Ian Goodfellow. Ses confrères doctorants célébraient leur diplôme et lui demandèrent assistance pour résoudre un problème de synthèse d'image.\nDans la publication originale, il écrit: \"On peut comparer le modèle génératif à une équipe de faussaires qui tentent de produire de la fausse monnaie et de l'utiliser sans se faire repérer, tandis que le modèle discriminateur s'apparente à la police, qui tente de détecter la fausse monnaie. La rivalité dans ce jeu pousse les deux équipes à perfectionner leurs méthodes jusqu'à ce que les contrefaçons soient impossibles à distinguer des pièces authentiques.\""
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "Au Japon, la société DataGrid utilise les réseaux antagonistes génératifs afin de générer des images de corps humains entiers.\nEn Espagne, l'artiste et programmeur Mario Klingemann utilise lui aussi les GANs dans sa démarche de création artistique avec son projet My Artificial Muse.\nDe même, l'artiste Emmanuel Guez utilise les GANs pour alimenter une série de portraits pour son projet Photo_ID.\nLe groupe allemand Lindemann utilise les GANs pour le clip vidéo de Ich weiß es nicht.\nL'utilisation de ces algorithmes en art peut être associé à un courant nommé le « GANisme ».\nEn 2026, Grégory Chatonsky créé la première oeuvre d'art public pérenne utilisant l'IA  dans le cadre d'Un été au Havre."
+   }
+  ]
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "chatgpt_chars": 55040,
+ "chatgpt_headings": [
+  "== Caractéristiques ==",
+  "=== Modèles ===",
+  "=== Services complémentaires ===",
+  "==== ChatGPT Atlas ====",
+  "==== ChatGPT Apps ====",
+  "=== Fonctionnement ===",
+  "=== Limites technologiques ===",
+  "=== Vérification de l'âge de l'utilisateur ===",
+  "== Utilisation ==",
+  "=== Nature et origine des demandes ===",
+  "== Modèle économique ==",
+  "=== Coûts d'exploitation ==="
+ ],
+ "n_headings": 46,
+ "n_docs": 12,
+ "total_chars": 243877,
+ "n_chunks": 375,
+ "per_page": {
+  "Intelligence artificielle générative": 87,
+  "ChatGPT": 86,
+  "Grand modèle de langage": 45,
+  "Apprentissage par renforcement": 40,
+  "Apprentissage auto-supervisé": 29,
+  "Google Gemini": 24,
+  "DALL-E": 13,
+  "Réseaux antagonistes génératifs": 12,
+  "Midjourney": 12,
+  "Stable Diffusion": 12,
+  "LLaMA": 8,
+  "Transformeur génératif préentraîné": 7
+ },
+ "page_chars": {
+  "Intelligence artificielle générative": 54170,
+  "Transformeur génératif préentraîné": 3810,
+  "Google Gemini": 17221,
+  "Grand modèle de langage": 29201,
+  "ChatGPT": 55040,
+  "LLaMA": 5465,
+  "Réseaux antagonistes génératifs": 7739,
+  "Apprentissage auto-supervisé": 18263,
+  "Apprentissage par renforcement": 27491,
+  "DALL-E": 9837,
+  "Midjourney": 8627,
+  "Stable Diffusion": 7013
+ },
+ "chunk_metadata_example": {
+  "title": "Google Gemini",
+  "source": "https://fr.wikipedia.org/wiki/Google_Gemini"
+ }
+}

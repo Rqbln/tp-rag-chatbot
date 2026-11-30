@@ -1,0 +1,221 @@
+{
+ "similarity": [
+  {
+   "question": "Qui a fondé Midjourney ?",
+   "answer": "David Holz a fondé Midjourney.",
+   "titles": [
+    "Midjourney",
+    "Midjourney",
+    "Midjourney",
+    "Midjourney"
+   ],
+   "seconds": 0.7,
+   "context_chars": 3157,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+   "answer": "Les réseaux antagonistes génératifs ont été introduits par Ian Goodfellow et al. en 2014.",
+   "titles": [
+    "Réseaux antagonistes génératifs",
+    "Réseaux antagonistes génératifs",
+    "Réseaux antagonistes génératifs",
+    "Intelligence artificielle générative"
+   ],
+   "seconds": 3.6,
+   "context_chars": 3341,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+   "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.",
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Stable Diffusion"
+   ],
+   "seconds": 3.8,
+   "context_chars": 2854,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+   "answer": "Les trois modèles de la suite Gemini annoncée en décembre 2023 sont :\n\n1. Gemini Nano\n2. Gemini Pro\n3. Gemini Ultra",
+   "titles": [
+    "Google Gemini",
+    "Google Gemini",
+    "Google Gemini",
+    "Google Gemini"
+   ],
+   "seconds": 4.7,
+   "context_chars": 2951,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+   "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+   "titles": [
+    "LLaMA",
+    "LLaMA",
+    "LLaMA",
+    "Grand modèle de langage"
+   ],
+   "seconds": 4.3,
+   "context_chars": 2505,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  }
+ ],
+ "mmr": [
+  {
+   "question": "Qui a fondé Midjourney ?",
+   "answer": "David Holz a fondé Midjourney.",
+   "titles": [
+    "Midjourney",
+    "Midjourney",
+    "Stable Diffusion",
+    "Google Gemini"
+   ],
+   "seconds": 3.0,
+   "context_chars": 3044,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+   "answer": "Ian Goodfellow a inventé les réseaux antagonistes génératifs en 2014.",
+   "titles": [
+    "Réseaux antagonistes génératifs",
+    "Réseaux antagonistes génératifs",
+    "Intelligence artificielle générative",
+    "Apprentissage par renforcement"
+   ],
+   "seconds": 3.7,
+   "context_chars": 2841,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+   "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.",
+   "titles": [
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Stable Diffusion",
+    "Google Gemini"
+   ],
+   "seconds": 4.3,
+   "context_chars": 2214,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+   "answer": "Les trois modèles de la suite Gemini annoncée en décembre 2023 sont :\n\n1. Gemini Nano\n2. Gemini Pro\n3. Gemini Ultra",
+   "titles": [
+    "Google Gemini",
+    "Google Gemini",
+    "Google Gemini",
+    "LLaMA"
+   ],
+   "seconds": 5.0,
+   "context_chars": 3270,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  },
+  {
+   "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+   "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+   "titles": [
+    "LLaMA",
+    "LLaMA",
+    "LLaMA",
+    "Grand modèle de langage"
+   ],
+   "seconds": 1.8,
+   "context_chars": 2505,
+   "context_ok": true,
+   "answer_ok": true,
+   "page_ok": true
+  }
+ ],
+ "hard": [
+  {
+   "question": "Cite tous les modèles de la famille Gemini.",
+   "similarity": {
+    "answer": "Gemini 1.5 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 2.5 Flash-Lite.",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini"
+    ]
+   },
+   "mmr": {
+    "answer": "Gemini 1.5 Flash et Gemini 1.5 Pro.",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Stable Diffusion"
+    ]
+   }
+  },
+  {
+   "question": "Quel modèle a été publié en premier : DALL-E ou Stable Diffusion ?",
+   "similarity": {
+    "answer": "DALL-E a été révélé par OpenAI le 5 janvier 2021.",
+    "titles": [
+     "DALL-E",
+     "DALL-E",
+     "DALL-E",
+     "Stable Diffusion"
+    ]
+   },
+   "mmr": {
+    "answer": "Je ne sais pas.",
+    "titles": [
+     "DALL-E",
+     "Stable Diffusion",
+     "DALL-E",
+     "Stable Diffusion"
+    ]
+   }
+  },
+  {
+   "question": "Quelle est la différence entre un GAN et un modèle de diffusion ?",
+   "similarity": {
+    "answer": "Un GAN (réseau antagoniste génératif) est composé de deux parties : un réseau générateur qui crée de nouveaux échantillons de données, et un réseau discriminateur qui évalue si ces échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans un processus concurrentiel, où le générateur essaie de produire des échantillons de meilleure qualité et plus réalistes, tandis que le discriminateur s'efforce d'identifier avec précision les faux échantillons.\n\nUn modèle de diffusion, comme Stable Diffusion, consiste à débruiter une image de façon à y faire apparaître le motif demandé, même si celui-ci est absent de l'image de départ.",
+    "titles": [
+     "Intelligence artificielle générative",
+     "Apprentissage auto-supervisé",
+     "Réseaux antagonistes génératifs",
+     "Intelligence artificielle générative"
+    ]
+   },
+   "mmr": {
+    "answer": "Les réseaux antagonistes génératifs (GAN) sont composés de deux parties : un réseau générateur créant de nouveaux échantillons de données, et un réseau discriminateur, qui évalue si les échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans le cadre d'un processus concurrentiel, le réseau générateur essayant continuellement de produire des échantillons de meilleure qualité et plus réalistes, tandis que le réseau discriminateur s'efforce d'identifier avec précision les faux échantillons.\n\nLes modèles de diffusion, comme Stable Diffusion, consistent à débruiter une image de façon à y faire apparaître le motif demandé alors que celui-ci est absent de l'image de départ.",
+    "titles": [
+     "Intelligence artificielle générative",
+     "Apprentissage auto-supervisé",
+     "Réseaux antagonistes génératifs",
+     "Stable Diffusion"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "question": "Qui a inventé les réseaux antagonistes génératifs, et dans quelles circonstances ?",
+  "answer": "Les réseaux antagonistes génératifs ont été introduits par Goodfellow et al. en 2014 [1].",
+  "titles": [
+   "Réseaux antagonistes génératifs",
+   "Réseaux antagonistes génératifs",
+   "Réseaux antagonistes génératifs",
+   "Intelligence artificielle générative"
+  ]
+ },
+ {
+  "question": "Quelles entreprises ont été poursuivies en justice par des artistes, et pourquoi ?",
+  "answer": "Stability AI, Midjourney et DeviantArt ont été poursuivies en justice par des artistes. Les artistes ont affirmé que ces sociétés avaient violé les droits de millions d'artistes en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web sans le consentement des artistes créateurs [1][2].",
+  "titles": [
+   "Stable Diffusion",
+   "Midjourney",
+   "Intelligence artificielle générative",
+   "Réseaux antagonistes génératifs"
+  ]
+ }
+]

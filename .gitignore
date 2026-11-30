@@ -1,0 +1,21 @@
+# Secrets : clés API (jamais sur GitHub)
+.env
+.streamlit/secrets.toml
+
+# Bases vectorielles : régénérables, volumineuses, propres à la machine et au modèle d'embeddings
+chroma_db_*/
+
+# Environnement virtuel : dépend de la machine, se recrée avec requirements.txt
+.venv/
+
+# Bytecode Python généré automatiquement
+__pycache__/
+*.pyc
+
+# Divers
+.DS_Store
+
+# Supports du cours et sujet : documents de l'enseignant, non redistribués
+enonce_TP_RAG.pdf
+LLM_Course_L5_RAG.pdf
+TP_RAG_Mineur*.zip

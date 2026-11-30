@@ -1,0 +1,322 @@
+{
+ "chat": {
+  "mistral-small:24b": [
+   {
+    "question": "Qui a fondé Midjourney ?",
+    "answer": "David Holz a fondé Midjourney.",
+    "titles": [
+     "Midjourney",
+     "Midjourney",
+     "Midjourney",
+     "Midjourney"
+    ],
+    "seconds": 1.2,
+    "context_chars": 3157,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+    "answer": "Les réseaux antagonistes génératifs ont été introduits par Ian Goodfellow et al. en 2014.",
+    "titles": [
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Intelligence artificielle générative"
+    ],
+    "seconds": 1.9,
+    "context_chars": 3341,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+    "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.",
+    "titles": [
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion"
+    ],
+    "seconds": 2.5,
+    "context_chars": 2854,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+    "answer": "Les trois modèles de la suite Gemini annoncée en décembre 2023 sont :\n\n1. Gemini Nano\n2. Gemini Pro\n3. Gemini Ultra",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini"
+    ],
+    "seconds": 2.8,
+    "context_chars": 2951,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+    "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+    "titles": [
+     "LLaMA",
+     "LLaMA",
+     "LLaMA",
+     "Grand modèle de langage"
+    ],
+    "seconds": 3.2,
+    "context_chars": 2505,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   }
+  ],
+  "qwen2.5:7b": [
+   {
+    "question": "Qui a fondé Midjourney ?",
+    "answer": "David Holz, cofondateur de Leap Motion, a fondé Midjourney.",
+    "titles": [
+     "Midjourney",
+     "Midjourney",
+     "Midjourney",
+     "Midjourney"
+    ],
+    "seconds": 1.8,
+    "context_chars": 3157,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+    "answer": "Les réseaux antagonistes génératifs (GANs) ont été inventés par Ian J. Goodfellow et ses collègues en 2014.",
+    "titles": [
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Intelligence artificielle générative"
+    ],
+    "seconds": 2.3,
+    "context_chars": 3341,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+    "answer": "Stable Diffusion a été entraîné sur 256 GPU Nvidia A100, pour un coût de 600 000 $.",
+    "titles": [
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion"
+    ],
+    "seconds": 2.5,
+    "context_chars": 2854,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+    "answer": "Gemini Pro sera disponible pour les développeurs via le Google Generative AI Studio ou Vertex AI sur Google Cloud le 13 décembre 2023.",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini"
+    ],
+    "seconds": 2.5,
+    "context_chars": 2951,
+    "context_ok": true,
+    "answer_ok": false,
+    "page_ok": true
+   },
+   {
+    "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+    "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+    "titles": [
+     "LLaMA",
+     "LLaMA",
+     "LLaMA",
+     "Grand modèle de langage"
+    ],
+    "seconds": 2.4,
+    "context_chars": 2505,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   }
+  ],
+  "mistral:7b": [
+   {
+    "question": "Qui a fondé Midjourney ?",
+    "answer": " David Holz a fondé Midjourney.",
+    "titles": [
+     "Midjourney",
+     "Midjourney",
+     "Midjourney",
+     "Midjourney"
+    ],
+    "seconds": 2.1,
+    "context_chars": 3157,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+    "answer": " Les réseaux antagonistes génératifs ont été inventés par Ian J. Goodfellow et ses collaborateurs en 2014.",
+    "titles": [
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Intelligence artificielle générative"
+    ],
+    "seconds": 2.2,
+    "context_chars": 3341,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+    "answer": " 600 000 $ ont été dépensés pour entraîner Stable Diffusion sur 256 GPU Nvidia A100.",
+    "titles": [
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion"
+    ],
+    "seconds": 2.2,
+    "context_chars": 2854,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+    "answer": " Les trois modèles de la suite Gemini annoncés en décembre 2023 sont :\n\n1. Gemini Nano : version allégée de Gemini, qui tourne nativement et hors-ligne sur des smartphones Android.\n2. Gemini Pro : le modèle intermédiaire, qui remplacera LaMDA dans Bard pour les pays anglophones.\n3. Gemini Ultra : le modèle le plus avancé et le plus performant, qui sera finalement lancé en février 2024.",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini"
+    ],
+    "seconds": 5.6,
+    "context_chars": 2951,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+    "answer": " La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+    "titles": [
+     "LLaMA",
+     "LLaMA",
+     "LLaMA",
+     "Grand modèle de langage"
+    ],
+    "seconds": 3.2,
+    "context_chars": 2505,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   }
+  ],
+  "llama3.1:8b-instruct-q8_0": [
+   {
+    "question": "Qui a fondé Midjourney ?",
+    "answer": "David Holz, cofondateur de Leap Motion, a fondé Midjourney.",
+    "titles": [
+     "Midjourney",
+     "Midjourney",
+     "Midjourney",
+     "Midjourney"
+    ],
+    "seconds": 4.5,
+    "context_chars": 3157,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Qui a inventé les réseaux antagonistes génératifs, et en quelle année ?",
+    "answer": "Selon le contexte fourni, les réseaux antagonistes génératifs ont été introduits par Goodfellow et al. en 2014.",
+    "titles": [
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Réseaux antagonistes génératifs",
+     "Intelligence artificielle générative"
+    ],
+    "seconds": 3.6,
+    "context_chars": 3341,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Combien de GPU ont servi à entraîner Stable Diffusion, et pour quel coût ?",
+    "answer": "Selon le contexte fourni, Stable Diffusion a été entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.",
+    "titles": [
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion",
+     "Stable Diffusion"
+    ],
+    "seconds": 2.9,
+    "context_chars": 2854,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "Quels sont les trois modèles de la suite Gemini annoncée en décembre 2023 ?",
+    "answer": "Selon le contexte [1], les trois modèles de la suite Gemini annoncée en décembre 2023 sont :\n\n1. Gemini Nano : version allégée de Gemini, prévue pour tourner nativement et hors-ligne sur des smartphones Android.\n2. Gemini Pro : le modèle intermédiaire, qui remplacera LaMDA dans Bard pour les pays anglophones.\n3. Gemini Ultra : le modèle le plus avancé et le plus performant de la suite Gemini.",
+    "titles": [
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini",
+     "Google Gemini"
+    ],
+    "seconds": 5.5,
+    "context_chars": 2951,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   },
+   {
+    "question": "En quelles tailles la version initiale de LLaMA a-t-elle été publiée ?",
+    "answer": "La version initiale de LLaMA a été publiée en quatre tailles différentes : 7, 13, 33 et 65 milliards de paramètres.",
+    "titles": [
+     "LLaMA",
+     "LLaMA",
+     "LLaMA",
+     "Grand modèle de langage"
+    ],
+    "seconds": 2.9,
+    "context_chars": 2505,
+    "context_ok": true,
+    "answer_ok": true,
+    "page_ok": true
+   }
+  ]
+ },
+ "embeddings": {
+  "bge-m3": {
+   "context_ok": 5,
+   "page_ok": 5
+  },
+  "all-minilm": {
+   "context_ok": 4,
+   "page_ok": 5
+  }
+ }
+}

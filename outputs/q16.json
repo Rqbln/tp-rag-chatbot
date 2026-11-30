@@ -1,0 +1,136 @@
+[
+ {
+  "question": "Qui a développé Stable Diffusion ?",
+  "answer": "Stability AI.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Stable_Diffusion"
+  ],
+  "titles": [
+   "Stable Diffusion",
+   "Stable Diffusion",
+   "Stable Diffusion",
+   "Stable Diffusion"
+  ],
+  "seconds": 5.8,
+  "chunks": [
+   {
+    "title": "Stable Diffusion",
+    "text": "Stable Diffusion est un modèle d'apprentissage automatique permettant de générer des images numériques de différents styles, y compris photoréalistes, à partir de descriptions en langage naturel. Le modèle peut également être utilisé pour d'autres tâches, comme la génération d'une image améliorée à partir d'une esquisse et d'une description textuelle.\nIl peut fonctionner sur la plupart des matériels grand public équipés d'une carte graphique même de moyenne gamme."
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "== Notes et références ==\n\n\n== Articles connexes ==\nStability AI\nDALL-E\nGoogle Brain\nArt créé par intelligence artificielle\nStyleGAN\n\n\n== Liens externes ==\n\n(en) Site officiel\n\n« Stable Diffusion, une nouvelle IA de création d'images qui mise sur l’open source », sur lesnumeriques.com, 7 septembre 2022\n« Stable Diffusion, l’IA qui crée des images, devient encore plus forte », sur Numerama, 26 novembre 2022\nMIT Technology Review, « Stable Diffusion, Imagen… les modèles d'IA génèrent-ils des images en bafouant la vie privée et les droits d'auteur ? », Capital,‎ 19 février 2023 (lire en ligne)\n« Les créateurs de Stable Diffusion « calment » leur IArtiste » [archive du 15 septembre 2024], sur cnetfrance.fr via Internet Archive, 24 novembre 2022\nGetty Images attaque Stable Diffusion en justice pour violation du droit d'auteur\nPierre Monnier, « Une intelligence artificielle est capable de lire dans les pensées et de les traduire en images », sur bfmtv.com, BFM Tech, 10 mars 2023"
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "En février 2024, Stability publie un modèle Stable Cascade construit sur l'architecture Würstchen. Il fonctionne dans un espace latent beaucoup plus petit. Alors que Stable Diffusion utilise un facteur de compression de 8, ce qui signifie qu'une image de 1024x1024 est encodée en 128x128, Stable Cascade atteint un facteur de compression de 42, ce qui signifie qu'il est possible d'encoder une image de 1024x1024 en 24x24. Ce type de modèle est bien adapté aux utilisations où l'efficacité est importante. Comme la version Turbo, sa licence est non-commerciale et elle est destinée à la recherche.\nLe 22 février 2024, Stability annonce la prochaine version de son modèle, Stable Diffusion 3."
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "=== Entraînement ===\nStable Diffusion est formé sur un sous-ensemble du jeu de données LAION-Aesthetics V2. Il est entraîné sur 256 GPU Nvidia A100 pour un coût de 600 000 $.\n\n\n=== ControlNet ===\nControlNet est une structure de réseau neuronal qui permet d'ajouter un conditionnement spécifique à des images générées par Stable Diffusion à partir de texte. Les ControlNet utilisent une image de référence pour conditionner la génération. L'image passe un préprocesseur (détection de contours, de profondeur, de pose, etc.) et sert alors de guide à la génération. Cela permet par exemple de conserver la composition de l'image de référence dans les générations.\nExemples de ControlNet (liste non exhaustive) :"
+   }
+  ]
+ },
+ {
+  "question": "Quelle est la différence entre un GAN et un modèle de diffusion ?",
+  "answer": "Un GAN (réseau antagoniste génératif) est composé de deux parties : un réseau générateur qui crée de nouveaux échantillons de données, et un réseau discriminateur qui évalue si ces échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans un processus concurrentiel, où le générateur essaie de produire des échantillons de meilleure qualité et plus réalistes, tandis que le discriminateur s'efforce d'identifier avec précision les faux échantillons.\n\nUn modèle de diffusion, comme Stable Diffusion, consiste à débruiter une image de façon à y faire apparaître le motif demandé, même si celui-ci est absent de l'image de départ.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+   "https://fr.wikipedia.org/wiki/Apprentissage_auto-supervisé",
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs"
+  ],
+  "titles": [
+   "Intelligence artificielle générative",
+   "Apprentissage auto-supervisé",
+   "Réseaux antagonistes génératifs",
+   "Intelligence artificielle générative"
+  ],
+  "seconds": 10.8,
+  "chunks": [
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "les réseaux antagonistes génératifs (GAN), composés de deux parties : un réseau générateur créant de nouveaux échantillons de données, et un réseau discriminateur, qui évalue si les échantillons sont réels ou faux. Les deux réseaux sont entraînés ensemble dans le cadre d'un processus concurrentiel, le réseau générateur essayant continuellement de produire des échantillons de meilleure qualité et plus réalistes, tandis que le réseau discriminateur s'efforce d'identifier avec précision les faux échantillons;\nles auto-encodeurs variationnels (VAE) ;\nles modèles de diffusion (ex. : Stable Diffusion), qui consistent à débruiter une image de façon à y faire apparaître le motif demandé alors que celui-ci est absent de l'image de départ;"
+   },
+   {
+    "title": "Apprentissage auto-supervisé",
+    "text": "Les promoteurs des JEPAs (dont Yann Le Cun) soutiennent que les modèles génératifs (modèles de diffusion y compris), sont fondamentalement inadaptés comme base de l'IA générale car devant prédire chaque détail dans l'espace d'observation continu, ce qui les rend coûteux, inadaptés à la modélisation de « modèles du monde » hiérarchiques et peu robustes face au bruit, alors que le JEPA prédit seulement des représentations latentes abstraites jugées plus proches du fonctionnement cognitif souhaité en rendant l'IA bien moins dépendante des jeux de données labellisés. D'autres chercheurs estiment au contraire que si les modèles de diffusion sont effectivement très consommateurs de ressources informatiques, ils sont aujourd'hui les meilleurs estimateurs de distributions complexes à haute dimension, garantissent que les échantillons respectent la densité complète des données. D'autres enfin relativisent en notant qu'on peut combiner ces deux approches dans des variantes génératives (par"
+   },
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "== Mathématiques ==\nUn GAN classique est basée sur un jeu à somme nulle entre 2 joueurs : générateur et discriminateur. Le jeu est défini sur un espace de probabilité (Ω,ℬ,μr). L'ensemble de stratégies du générateur est l'ensemble de toutes les mesures de probabilité μG sur (Ω,ℬ), et l'ensemble de stratégies du discriminateur est l'ensemble des fonctions mesurables D:Ω→[0,1].\nL'objectif du jeu est le suivant :L(μG,D):=𝔼x∼μref[ln⁡D(x)]+𝔼x∼μG[ln⁡(1−D(x))]. Le générateur vise à le minimiser, tandis que le discriminateur vise à le maximiser.\nUn théorème de base du GAN stipule que :"
+   },
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "les modèles de diffusion (ex. : Stable Diffusion), qui consistent à débruiter une image de façon à y faire apparaître le motif demandé alors que celui-ci est absent de l'image de départ;\nles transformeurs génératifs préentraînés (Generative Pretrained Transformers, ou GPT en anglais), un type de modèle d'apprentissage profond basé sur l'architecture transformeur, préentraîné sur de grands ensembles de données non étiquetées, équipé d'un « mécanisme d'attention » et capable de générer du nouveau texte semblable à celui écrit par des humains.\nL'IA générative est encore loin de répondre « de manière fiable ou digne de confiance, et il reste encore beaucoup de travail à faire pour rendre ces sources fiables et impartiales », mais elle a des applications (actuelles ou potentielles) dans des domaines aussi variés que l’art, l'industrie, le jeu vidéo, la musique, la médecine, le développement logiciel, le marketing, les biotechnologies, la finance ou encore la mode."
+   }
+  ]
+ },
+ {
+  "question": "En quelle année ChatGPT a-t-il été lancé ?",
+  "answer": "ChatGPT a été lancé en novembre 2022.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Transformeur_génératif_préentraîné",
+   "https://fr.wikipedia.org/wiki/ChatGPT"
+  ],
+  "titles": [
+   "Transformeur génératif préentraîné",
+   "ChatGPT",
+   "ChatGPT",
+   "ChatGPT"
+  ],
+  "seconds": 4.9,
+  "chunks": [
+   {
+    "title": "Transformeur génératif préentraîné",
+    "text": "=== Exemples d'utilisation ===\nChatGPT (Chat Generative Pre-trained Transformer) est un chatbot lancé par OpenAI en novembre 2022. Il utilise GPT-3.5 et GPT-4 et est affiné (une approche de l'apprentissage par transfert)  avec des techniques d'apprentissage supervisé et par renforcement.\nBioGPT est un GPT qui se concentre sur la réponse aux questions biomédicales. Il est développé par Microsoft.\nProtGPT2 est un GPT qui se concentre sur la conception de protéines."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "L'application mobile ChatGPT, lancée en mai 2023 sur iOS et ensuite sur Android, intègre une technologie de reconnaissance vocale nommée Whisper qui permet de converser par la voix avec le robot.\nChatGPT peut répondre dans de nombreuses langues, mais fonctionne le mieux en anglais, car principalement formé sur un corpus anglophone (dont Wikipédia en anglais). Il est entraîné de façon à réduire le taux de réponses fausses ou nocives. Par ailleurs, un filtrage est effectué par une API de modération, les sujets classifiés par exemple comme racistes, sexuels ou sexistes étant rejetés. De nombreux auteurs cherchent à comparer ChatGPT de manière anthropocentrée, c'est-à-dire par rapport à ce que pourrait faire un humain moyen dans un large éventail de domaines. Bubeck et al en 2023 lui prêtent des « étincelles d’IAG » et dans American Scientific Roivainen (2023) a estimé son équivalent QI verbal à 155, ce qui le placerait dans le top 0,1 % des candidats humains."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "ChatGPT, prononcé en français [ t͡ʃat.ʒe.pe.te], est un agent conversationnel (chatbot) d'intelligence artificielle développé par OpenAI. ChatGPT utilise des transformeurs génératifs préentraînés, tels que GPT-5, afin de générer du texte, des images ou des réponses vocales. Il est le 5e site web le plus visité en 2026.\nChatGPT est capable de répondre à des questions, de tenir des conversations, de générer du code informatique, de faire des recherches sur Internet, d'écrire, de traduire ou encore de synthétiser des textes. Il peut le faire en tenant compte du contexte et de contraintes telles que le style d'écriture. Il peut aussi servir d'assistant vocal ou générer des images. Les abonnements payants (ChatGPT « Plus », « Team » et « Enterprise ») offrent un seuil d'utilisation plus élevé, ainsi que des fonctionnalités supplémentaires."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "En raison de ses multiples capacités, ChatGPT suscite des inquiétudes quant aux risques de détournement à des fins malveillantes, de plagiat dans le monde universitaire et de suppressions d'emplois dans certains secteurs, en plus de soulever des préoccupations en matière de sécurité et de désinformation, car le modèle peut être utilisé pour créer des textes faux et des informations trompeuses.\nChatGPT est lancé en novembre 2022 dans une version gratuite où il n'a pas accès à Internet comme source d'informations. Il bénéficie aussitôt d’une large exposition médiatique et reçoit un accueil globalement positif, bien que son exactitude factuelle soit critiquée. En juillet 2026, ChatGPT compte plus d'un milliard de comptes enregistrés, dont 2 millions d'entreprises, et la société OpenAI est valorisée à 852 milliards de dollars américains."
+   }
+  ]
+ },
+ {
+  "question": "Quelle est la capitale de l'Australie ?",
+  "answer": "Je ne sais pas.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Réseaux_antagonistes_génératifs",
+   "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+   "https://fr.wikipedia.org/wiki/ChatGPT",
+   "https://fr.wikipedia.org/wiki/Stable_Diffusion"
+  ],
+  "titles": [
+   "Réseaux antagonistes génératifs",
+   "Intelligence artificielle générative",
+   "ChatGPT",
+   "Stable Diffusion"
+  ],
+  "seconds": 4.8,
+  "chunks": [
+   {
+    "title": "Réseaux antagonistes génératifs",
+    "text": "== Histoire ==\nL'invention du concept actuel et son implémentation dans un prototype auraient eu lieu à Montréal, en 2014, lors d'une sortie au restaurant, par Ian Goodfellow. Ses confrères doctorants célébraient leur diplôme et lui demandèrent assistance pour résoudre un problème de synthèse d'image.\nDans la publication originale, il écrit: \"On peut comparer le modèle génératif à une équipe de faussaires qui tentent de produire de la fausse monnaie et de l'utiliser sans se faire repérer, tandis que le modèle discriminateur s'apparente à la police, qui tente de détecter la fausse monnaie. La rivalité dans ce jeu pousse les deux équipes à perfectionner leurs méthodes jusqu'à ce que les contrefaçons soient impossibles à distinguer des pièces authentiques.\""
+   },
+   {
+    "title": "Intelligence artificielle générative",
+    "text": "Rishi Sunak (premier ministre britannique) a invité la communauté internationale à Bletchey park en novembre 2023 pour un premier sommet mondial en sûreté de l'IA, abordant notamment les risques existentiels liés à l'IA. Sunak propose la création d'un groupe d'experts internationaux, sur le modèle du GIEC, qui serait dans un premier temps chargé de publier un état des lieux de l'IA. Le 1er novembre, la Chine, les États-Unis, l'Union européenne et une vingtaine de pays ont signé la déclaration de Bletchley pour un développement « sûr » de l'intelligence artificielle. La veille, trois de ces pays (France, Allemagne et Italie) avaient signé à Rome un accord de coopération sur l'IA « dans le prolongement des efforts globaux déployés en faveur de la transition numérique et écologique »."
+   },
+   {
+    "title": "ChatGPT",
+    "text": "=== Appel à la résiliation ===\nAfin de s'opposer au soutien financier de 25 millions de dollars apporté à Donald Trump par le président d’OpenAI Greg Brockman et sa femme, une initiative baptisée QuitGTP est lancée sur Reddit et incite les usagers de ChatGPT à résilier leur abonnement. Une autre motivation était d'entraver le travail de l’agence américaine de contrôle de l’immigration (ICE), qui utilisait un outil alimenté par GPT-4 pour recruter ses membres.\nEn février 2026, le Pentagone et l'administration de Donald Trump ont rejeté Anthropic, un concurrent d'OpenAI qui refuse d'autoriser l'utilisation de son modèle Claude pour la surveillance domestique de masse et les armes complètement autonomes. Peu de temps après, OpenAI annonce un accord avec le Pentagone. Sam Altman affirme que son accord inclut des restrictions similaires, mais le sujet est débattu et le mouvement de contestation prend de l'ampleur.\n\n\n== Interdictions =="
+   },
+   {
+    "title": "Stable Diffusion",
+    "text": "== Poursuites en justice ==\nEn janvier 2023, trois artistes — Sarah Andersen, Kelly McKernan et Karla Ortiz — intentent une action en justice contre Stability AI, Midjourney et DeviantArt, créateurs des générateurs d'art Stable Diffusion, Midjourney et DreamUp, affirmant que ces sociétés avaient bafoué les droits de « millions d'artistes » en entraînant leurs outils d'intelligence artificielle sur cinq milliards d'images extraites du web « sans le consentement des artistes créateurs ».\nLe juge de district américain William Orrick III rejette certaines des revendications de l'action collective, y compris toutes les allégations dirigées contre Midjourney et DeviantArt. Il indique que les artistes peuvent amender leur plainte contre les deux entreprises, dont les systèmes utilisent la technologie de texte à image Stable Diffusion de Stability."
+   }
+  ]
+ }
+]

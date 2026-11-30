@@ -33,7 +33,8 @@ CHAT_MODEL = os.getenv("CHAT_MODEL", DEFAULT_MODELS[PROVIDER][0])
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", DEFAULT_MODELS[PROVIDER][1])
 # Une base par fournisseur (et par modèle d'embeddings) : des embeddings de modèles différents
 # ne sont pas compatibles
-PERSIST_DIR = os.getenv("CHROMA_DIR", f"chroma_db_{PROVIDER}")
+# (chemin relatif au dossier de main.py, quel que soit le dossier depuis lequel on lance le programme)
+PERSIST_DIR = os.getenv("CHROMA_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), f"chroma_db_{PROVIDER}"))
 OLLAMA_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
 
 CHUNK_SIZE = 1000

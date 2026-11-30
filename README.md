@@ -50,6 +50,12 @@ L'interface web affiche l'historique, les sources cliquables et, dans une zone r
 Deux options dans la barre latérale : la **mémoire** (les questions de suivi comme « Et qui l'a créé ? » sont
 reformulées avant la recherche) et les **citations** `[n]` des passages.
 
+### Sans modèle de langage
+
+Si aucune clé n'est renseignée et qu'aucun serveur Ollama ne répond (c'est le cas de la démo en ligne :
+https://tp-rag-chatbot-je2ekbhk8eg9jjd4cxwbxd.streamlit.app/), l'application passe en **mode recherche seule** :
+recherche BM25 sur `outputs/corpus.json`, affichage des passages et de leurs sources, sans réponse rédigée.
+
 ## Docker
 
 ```bash

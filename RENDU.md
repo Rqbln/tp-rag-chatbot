@@ -165,7 +165,7 @@ Sans la consigne, le système semble **meilleur** (6/6 réponses exactes), mais 
 | chunk_size × $k$ | 300 coupe les listes ; 1 000 × 4 suffit | Contexte suffisant au moindre coût |
 | Multi-query | corrige Gemini, +1,4 s | Utile pour les questions larges |
 | MMR | 2,4 pages contre 1,4 | Bon pour comparer, mauvais pour lister |
-| Mémoire | « Et qui l'a créé ? » → « Qui a créé LLaMA ? » | Réécrire la question avant de chercher |
+| Mémoire | « Et qui l'a créé ? » $\rightarrow$ « Qui a créé LLaMA ? » | Réécrire la question avant de chercher |
 | Coûts | 801 tokens en entrée contre 23 en sortie | Le contexte domine la facture |
 | Évaluation | exactitude 6/6 mais fidélité 4/6 sans consigne | Mesurer recherche et génération séparément |
 | Déploiement sans clé | `ConnectionError`, puis mode recherche seule | Prévoir un mode dégradé quand le LLM manque |
